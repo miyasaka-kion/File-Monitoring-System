@@ -1,0 +1,13 @@
+{
+    "csv_file_path": "s_acct.csv",
+    "monitor_directory": "test/allocate/",
+    "email": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "your_email@gmail.com",
+        "sender_password": "your_app_password",
+        "recipient_email": "monitor@example.com"
+    },
+    "log_level": "INFO",
+    "check_interval": 1
+}
